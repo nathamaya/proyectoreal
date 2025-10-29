@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppKids.JuegoPage"
+             Shell.NavBarIsVisible="False"
+             Title="Match Game">
+    
+
+    <VerticalStackLayout Padding="20" Spacing="20" VerticalOptions="Center">
+        <Label x:Name="lblPrincipal"
+           Text="Match Game"
+           FontSize="24"
+           HorizontalOptions="Center"
+           TextColor="white" />
+
+        <Grid x:Name="Grid1"
+          RowSpacing="10"
+          ColumnSpacing="10"
+          Padding="10"
+          BackgroundColor="#ffffff">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="80"/>
+                <RowDefinition Height="80"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="80"/>
+                <ColumnDefinition Width="80"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- 16 botones -->
+            <!-- Los botones se agregan desde el code-behind para simplificar lógica -->
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>

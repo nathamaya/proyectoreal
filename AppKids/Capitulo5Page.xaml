@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppKids.Capitulo5Page"
+             Title="Capitulo5Page"
+             NavigationPage.HasNavigationBar="False"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="Transparent">
+
+    <Grid>
+        <!-- Fondo -->
+        <Image Source="fondo_mente2.jpg"
+               Aspect="AspectFill"
+               Opacity="0.85" />
+
+        <!-- Contenido -->
+        <ScrollView VerticalScrollBarVisibility="Never">
+            <VerticalStackLayout Padding="20" Spacing="25" VerticalOptions="Center" HorizontalOptions="Center">
+
+                <Label Text="Aprender a perdonarte"
+                       FontSize="36"
+                       FontAttributes="Bold"
+                       TextColor="#FFD54F"
+                       HorizontalOptions="Center"
+                       FontFamily="cursive" />
+
+                <Image Source="lkp.jpg"
+                       HeightRequest="150"
+                       HorizontalOptions="Center" />
+
+                <Label Text="Perdonarse a uno mismo no significa olvidar lo que pasó, sino aceptar que todos cometemos errores y merecemos aprender de ellos. La culpa es una señal de aprendizaje, pero aferrarse a ella nos impide avanzar y vivir con paz interior."
+                       FontSize="16"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Label Text="Al practicar el perdón propio, aprendemos a reconocer nuestras limitaciones, a tratarnos con compasión y a tomar decisiones más conscientes. Cada paso hacia el perdón nos acerca a la tranquilidad emocional y a una vida más equilibrada."
+                       FontSize="16"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Label Text="Recuerda: quien se perdona, se libera; y quien se libera, puede avanzar con confianza."
+                       FontSize="16"
+                       FontAttributes="Italic"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Button Text="Ir a Preguntas"
+                        BackgroundColor="#FFD54F"
+                        TextColor="Black"
+                        FontAttributes="Bold"
+                        FontSize="20"
+                        CornerRadius="25"
+                        HeightRequest="60"
+                        HorizontalOptions="FillAndExpand"
+                        Clicked="OnPreguntasClicked" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+    </ContentPage>

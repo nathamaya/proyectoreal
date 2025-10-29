@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppKids.Capitulo3Page"
+             Title="Capitulo3Page"
+             NavigationPage.HasNavigationBar="False"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="Transparent">
+
+    <Grid>
+        <!-- Fondo -->
+        <Image Source="fondo_mente2.jpg"
+               Aspect="AspectFill"
+               Opacity="0.85" />
+
+        <!-- Contenido -->
+        <ScrollView VerticalScrollBarVisibility="Never">
+            <VerticalStackLayout Padding="20" Spacing="25" VerticalOptions="Center" HorizontalOptions="Center">
+
+                <Label Text="El valor del amor propio"
+                       FontSize="36"
+                       FontAttributes="Bold"
+                       TextColor="#FFD54F"
+                       HorizontalOptions="Center"
+                       FontFamily="cursive" />
+
+                <Image Source="upi.jpg"
+                       HeightRequest="150"
+                       HorizontalOptions="Center" />
+
+                <Label Text="El amor propio no es egoísmo, sino reconocer nuestro valor y tratarnos con respeto. Cuando aprendemos a querernos, dejamos de aceptar cosas que nos hacen daño y comenzamos a poner límites saludables. Estos límites no alejan a las personas, sino que enseñan cómo queremos ser tratados."
+                       FontSize="16"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Label Text="Cuidar de nosotros mismos también implica aceptar nuestros errores sin juzgarnos, perdonarnos y seguir adelante. Cada día es una oportunidad para crecer, aprender y construir una versión más fuerte y tranquila de nosotros mismos."
+                       FontSize="16"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Label Text="Recuerda: quien se ama, se cuida; y quien se cuida, aprende a vivir en paz."
+                       FontSize="16"
+                       FontAttributes="Italic"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Button Text="Ir a Preguntas"
+                        BackgroundColor="#FFD54F"
+                        TextColor="Black"
+                        FontAttributes="Bold"
+                        FontSize="20"
+                        CornerRadius="25"
+                        HeightRequest="60"
+                        HorizontalOptions="FillAndExpand"
+                        Clicked="OnPreguntasClicked" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

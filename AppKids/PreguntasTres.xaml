@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppKids.PreguntasTres"
+             Title="PreguntasTres"
+             BackgroundColor="#FFF8E1"
+             Shell.NavBarIsVisible="False">
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="30">
+
+                <Label Text="Preguntas - Amor Propio y Límites"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="Brown"/>
+
+                <!-- Pregunta 1 -->
+                <Label Text="1. ¿Qué significa tener amor propio?" 
+                       FontSize="18"
+                       TextColor="Black"/>
+                <RadioButton x:Name="rb1_1" Content="Pensar solo en uno mismo" GroupName="p1" TextColor="Black"/>
+                <RadioButton x:Name="rb1_2" Content="Reconocer nuestro valor y tratarnos con respeto" GroupName="p1" TextColor="Black"/>
+                <RadioButton x:Name="rb1_3" Content="Evitar hablar con los demás" GroupName="p1" TextColor="Black"/>
+                <Image x:Name="imgP1" IsVisible="False" HeightRequest="30" />
+
+                <!-- Pregunta 2 -->
+                <Label Text="2. ¿Por qué son importantes los límites personales?" 
+                       FontSize="18"
+                       TextColor="Black"/>
+                <RadioButton x:Name="rb2_1" Content="Porque nos ayudan a cuidar nuestro bienestar" GroupName="p2" TextColor="Black"/>
+                <RadioButton x:Name="rb2_2" Content="Porque nos hacen alejarnos de todos" GroupName="p2" TextColor="Black"/>
+                <RadioButton x:Name="rb2_3" Content="Porque hacen que los demás se enojen" GroupName="p2" TextColor="Black"/>
+                <Image x:Name="imgP2" IsVisible="False" HeightRequest="30" />
+
+                <!-- Pregunta 3 -->
+                <Label Text="3. ¿Qué debemos hacer cuando cometemos errores?" 
+                       FontSize="18"
+                       TextColor="Black"/>
+                <RadioButton x:Name="rb3_1" Content="Castigarnos y rendirnos" GroupName="p3" TextColor="Black"/>
+                <RadioButton x:Name="rb3_2" Content="Aceptar, perdonarnos y seguir creciendo" GroupName="p3" TextColor="Black"/>
+                <RadioButton x:Name="rb3_3" Content="Culpar a los demás" GroupName="p3" TextColor="Black"/>
+                <Image x:Name="imgP3" IsVisible="False" HeightRequest="30" />
+
+                <!-- Botón -->
+                <Button Text="Siguiente capítulo"
+                        Clicked="Button_Clicked"
+                        BackgroundColor="#F9C80E"
+                        TextColor="Black"/>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Pantalla emergente -->
+        <Frame x:Name="popupResultado"
+               IsVisible="False"
+               BackgroundColor="#E0F7FA"
+               BorderColor="LightBlue"
+               CornerRadius="20"
+               Padding="20"
+               HorizontalOptions="Center"
+               VerticalOptions="Center"
+               WidthRequest="300">
+            <VerticalStackLayout Spacing="20" HorizontalOptions="Center">
+                <Label x:Name="lblResultado"
+                       FontSize="20"
+                       TextColor="Brown"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center" />
+                <Button Text="Continuar"
+                        Clicked="Continuar_Clicked"
+                        BackgroundColor="#F9C80E"
+                        TextColor="Black"/>
+            </VerticalStackLayout>
+        </Frame>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppKids.Capitulo2Page"
+             Title="Capitulo2Page"
+             NavigationPage.HasNavigationBar="False"
+             Shell.NavBarIsVisible="False">
+
+    <Grid>
+        <Image Source="fondo_mental.jpg"
+               Aspect="AspectFill"
+               Opacity="0.85" />
+
+        <ScrollView VerticalScrollBarVisibility="Never">
+            <VerticalStackLayout Padding="20" Spacing="25" VerticalOptions="Center" HorizontalOptions="Center">
+
+                <Label Text="Lo crucial que son tus pensamientos"
+                       FontSize="36"
+                       FontAttributes="Bold"
+                       TextColor="#FFD54F"
+                       HorizontalOptions="Center"
+                       FontFamily="cursive" />
+
+                <Image Source="opo.jpg"
+                       HeightRequest="150"
+                       HorizontalOptions="Center" />
+
+                <Label Text="A veces, la mente se llena de pensamientos negativos que afectan nuestro bienestar. Es importante recordar que los pensamientos no siempre son verdades, y que podemos aprender a manejarlos. Respirar profundo, expresar lo que sentimos y buscar ayuda cuando la necesitamos son pasos fundamentales para cuidar nuestra salud emocional."
+                       FontSize="16"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Label Text="Otro consejo importante es practicar la gratitud: reconocer las cosas buenas, por pequeñas que sean, puede mejorar el estado de ánimo. Además, rodearse de personas que nos apoyen y evitar compararnos con otros ayuda a mantener la autoestima equilibrada."
+                       FontSize="16"
+                       TextColor="White"
+                       LineBreakMode="WordWrap" />
+
+                <Label Text="Recuerda: cuidar tu mente es tan importante como cuidar tu cuerpo. Tomarte un momento para ti no es egoísmo, es amor propio."
+                       FontSize="16"
+                       TextColor="White"
+                       FontAttributes="Italic"
+                       LineBreakMode="WordWrap" />
+
+                <Button Text="Ir a Preguntas"
+                        BackgroundColor="#FFD54F"
+                        TextColor="Black"
+                        FontAttributes="Bold"
+                        FontSize="20"
+                        CornerRadius="25"
+                        HeightRequest="60"
+                        HorizontalOptions="FillAndExpand"
+                        Clicked="OnPreguntasClicked" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>
